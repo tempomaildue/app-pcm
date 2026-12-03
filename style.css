@@ -58,6 +58,11 @@ body {
   gap: 10px;
   cursor: pointer;
   min-width: 0;
+  flex: 1;
+}
+
+.brand-group > div {
+  min-width: 0;
 }
 
 .brand-icon {
@@ -75,17 +80,21 @@ body {
 }
 
 .brand-group h1 {
-  font-size: 1.15rem;
+  font-size: 1rem;
   font-weight: 700;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.2;
+  max-width: 24ch;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-wrap: balance;
 }
 
-.app-subtitle {
+.brand-subtitle {
   display: block;
-  font-size: 0.75rem;
-  opacity: 0.88;
+  font-size: 0.78rem;
+  line-height: 1.2;
+  opacity: 0.9;
+  margin-top: 2px;
 }
 
 .header-actions {
@@ -697,5 +706,14 @@ mark {
 
   .header-top {
     flex-wrap: wrap;
+  }
+
+  .brand-group h1 {
+    font-size: 0.92rem;
+    max-width: 22ch;
+  }
+
+  .brand-subtitle {
+    font-size: 0.72rem;
   }
 }
