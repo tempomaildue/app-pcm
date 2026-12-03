@@ -12,7 +12,7 @@
 
   // Dati di esempio iniziali (usati solo prima della prima pubblicazione cloud)
   const DEFAULT_DATA = {
-    appTitle: "Archivio Rapido",
+    appTitle: "Dipartimento per il programma di Governo",
     updatedAt: 0,
     sections: [
       {
@@ -575,8 +575,8 @@
       state.editMode = false;
     }
 
-    els.appTitleDisplay.textContent = appData.appTitle || "Archivio Rapido";
-    document.title = appData.appTitle || "Archivio Rapido";
+    els.appTitleDisplay.textContent = appData.appTitle || "Dipartimento per il programma di Governo";
+    document.title = appData.appTitle || "Dipartimento per il programma di Governo";
 
     els.toggleEditBtn.classList.toggle("hidden", !isAdmin);
     els.backupMenuBtn.classList.toggle("hidden", !isAdmin);
